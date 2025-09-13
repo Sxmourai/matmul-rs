@@ -1,0 +1,11 @@
+[workspace]
+resolver = "3"
+members = [
+    # "divan_plotter",
+    "kbonaci",
+]
+
+[profile.release]
+opt-level = 3
+debug = true
+lto = true
